@@ -236,7 +236,7 @@ body {
 }
 
 /* Trending  */
-.trendings-section {
+.trendings {
   display: grid;
   gap: 1em;
 
@@ -249,27 +249,28 @@ body {
   }
 }
 
-.trending-card {
+.trending__card {
   display: grid;
   grid-template-columns: 1fr 2fr;
   column-gap: 0.5em;
 }
 
-.trending-image {
+.trending__image {
   object-fit: cover;
   object-position: center;
   height: 100%;
   width: 100%;
 }
 
-.trending-content {
+.trending__content {
   display: grid;
 }
 
-.trending-stories-title:hover {
-  color: var(--Primary-Red);
-}
-.trending-rank {
+.trending__rank {
   color: var(--Primary-Red);
   font-size: 3em;
+}
+
+.trending__title:hover {
+  color: var(--Primary-Red);
 }
