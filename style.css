@@ -32,7 +32,7 @@ a {
 }
 
 img {
-  width: 100%
+  width: 100%;
 }
 
 html {
@@ -57,24 +57,24 @@ body {
 }
 
 /* Header */
-header {
+.header {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.logo {
+.header__logo {
   height: 3em;
   width: 4em;
 }
 
 /* Navigation */
 
-.navbar {
+.nav {
   display: none;
 }
 
-.navbar.expanded {
+.nav--expanded {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
@@ -90,43 +90,44 @@ header {
   top: 0;
 }
 
-.navbar ul {
+.nav__list {
   width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: start;
   row-gap: 2em;
   list-style: none;
-  a {
-    text-decoration: none;
-    color: var(--Very-Dark-Blue);
-  }
-  a:hover,
-  a:active {
-    color: var(--Primary-Red);
-  }
 }
 
-.menu-icon-open-btn,
-.menu-icon-close-btn {
+.nav__link {
+  text-decoration: none;
+  color: var(--Very-Dark-Blue);
+}
+
+.nav__link:hover,
+.nav__link:active {
+  color: var(--Primary-Red);
+}
+
+.nav__button--open,
+.nav_button--close {
   display: block;
   width: 2.5em;
   background-color: transparent;
   border: none;
-
 }
 
 /* Desktop view */
 @media (min-width: 35em) {
-  .menu-icon-open-btn,
-  .menu-icon-close-btn {
+  .nav__button--open,
+  .nav_button--close {
     display: none;
   }
 
-  .navbar {
+  .nav {
     display: flex;
   }
-  .navbar ul {
+  .nav__list {
     display: flex;
     flex-direction: row;
     column-gap: 1em;
@@ -139,7 +140,7 @@ header {
   gap: 2em;
 }
 
-.top-section {
+.top {
   display: grid;
   gap: 2em;
   @media (min-width: 35em) {
@@ -149,25 +150,25 @@ header {
 
 /* Story of the day */
 
-.story-of-the-day {
+.hero {
   display: grid;
   text-align: start;
   gap: 1em;
 }
 
-.story-of-the-day-thumbnail {
+.hero__thumbnail {
   img {
     height: 100%;
   }
 }
-  .story-of-the-day-content {
-    display: flex;
-    flex-direction: column;
-    gap: 1em;
-  }
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
 
 @media (min-width: 35em) {
-  .story-of-the-day-content {
+  .hero__content {
     display: grid;
     grid-template-areas:
       "title content"
@@ -175,17 +176,17 @@ header {
     gap: 0.5em;
   }
 }
-#story-of-the-day-title {
+.hero__title {
   grid-area: title;
   font-size: 2em;
   font-weight: 800;
 }
 
-#story-of-the-day-description {
+.hero__description {
   grid-area: content;
 }
 
-.read-more-btn {
+.hero__button {
   grid-area: button;
   max-width: 10em;
   border: none;
@@ -203,7 +204,7 @@ header {
 }
 
 /* New Section */
-.new-section {
+.news {
   min-width: 15em;
   display: grid;
   background-color: var(--Very-Dark-Blue);
@@ -212,67 +213,64 @@ header {
   gap: 1em;
 }
 
-#new-title {
+.news__title {
   color: var(--Primary-Orange);
   font-size: xx-large;
 }
 
-.new-cards-wrapper {
+.news__cards {
   display: grid;
   gap: 1.5em;
 }
 
-.new-card-title:hover {
+.news__card__title:hover {
   color: var(--Primary-Orange);
 }
 
-.new-card-description {
+.news__card__description {
   font-size: smaller;
 }
-.new-card:not(:last-child) {
+.news__card:not(:last-child) {
   border-bottom: 1px solid var(--Off-White);
   padding-block-end: 1.5em;
 }
 
 /* Trending  */
-.trendings-section {
+.trendings {
   display: grid;
   gap: 1em;
 
   @media (min-width: 35em) {
-grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
-   @media (min-width: 45em) {
-grid-template-columns: repeat(3, 1fr);
+  @media (min-width: 45em) {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
-.trending-card{
+.trending__card {
   display: grid;
   grid-template-columns: 1fr 2fr;
   column-gap: 0.5em;
 }
 
-.trending-image{
+.trending__image {
   object-fit: cover;
   object-position: center;
   height: 100%;
   width: 100%;
 }
 
-.trending-content {
+.trending__content {
   display: grid;
 }
 
-.trending-stories-title:hover {
+.trending__rank {
+  color: var(--Primary-Red);
+  font-size: 3em;
+}
+
+.trending__title:hover {
   color: var(--Primary-Red);
 }
-.trending-rank{
-color: var(--Primary-Red);
-font-size: 3em;
-}
-
-
-
-

@@ -21,34 +21,34 @@
     <title>News | Homepage</title>
   </head>
   <body>
-    <header>
-      <img class="logo" src="./assets/images/logo.svg" alt="Logo" />
+    <header class="header">
+      <img class="header__logo" src="./assets/images/logo.svg" alt="Logo" />
 
-      <nav class="navbar" aria-label="Primary" aria-live="polite">
-        <button type="button" class="menu-icon-close-btn">
-          <img src="./assets/images/icon-menu-close.svg" alt="Menu icon" />
+      <nav class="nav" aria-label="Primary" aria-live="polite">
+        <button type="button" class="nav__button nav_button--close">
+          <img src="./assets/images/icon-menu-close.svg" class="nav__icon--close" alt="Menu icon" />
         </button>
-        <ul>
-          <li><a href="#" aria-current="page">Home</a></li>
-          <li><a href="#">News</a></li>
-          <li><a href="#">Popular</a></li>
-          <li><a href="#">Trending</a></li>
-          <li><a href="#">Categories</a></li>
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#" class="nav__link" aria-current="page">Home</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">News</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Popular</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Trending</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Categories</a></li>
         </ul>
       </nav>
-      <button type="button" class="menu-icon-open-btn" aria-expanded="false">
-        <img src="./assets/images/icon-menu.svg"  alt="Menu icon" />
+      <button type="button" class="nav__button nav__button--open" aria-expanded="false">
+        <img src="./assets/images/icon-menu.svg" class="nav__icon nav__icon--open"  alt="Menu icon" />
       </button>
     </header>
 
     <main class="main">
-      <div class="top-section">
+      <div class="top">
         <section
-          class="story-of-the-day"
-          aria-labelledby="story-of-the-day-title"
-          aria-describedby="story-of-the-day-description"
+          class="hero"
+          aria-labelledby="hero__title"
+          aria-describedby="hero__description"
         >
-          <picture class="story-of-the-day-thumbnail">
+          <picture class="hero__thumbnail">
             <source
               width="100%"
               media="(min-width: 35em)"
@@ -60,37 +60,37 @@
               alt="Web3"
             />
           </picture>
-          <div class="story-of-the-day-content">
-            <h1 id="story-of-the-day-title">The Bright Future of Web 3.0?</h1>
-            <p id="story-of-the-day-description">
+          <div class="hero__content">
+            <h1 class="hero__title" id="hero__title">The Bright Future of Web 3.0?</h1>
+            <p class="hero__description" id="hero__description" >
               We dive into the next evolution of the web that claims to put the
               power of the platforms back into the hands of the people. But is
               it really fulfilling its promise?
             </p>
-            <button type="button" class="read-more-btn">Read more</button>
+            <button type="button" class="hero__button">Read more</button>
           </div>
         </section>
 
-        <section class="new-section" aria-labelledby="new-title">
-          <h2 id="new-title">News</h2>
+        <section class="news" aria-labelledby="new-title">
+          <h2 id="new-title" class="news__title">News</h2>
 
-          <div class="new-cards-wrapper">
-            <a href="" class="new-card">
-              <h3 class="new-card-title">Hydrogen VS Electric Cars</h3>
-              <p class="new-card-description">
+          <div class="news__cards">
+            <a href="#" class="news__card">
+              <h3 class="news__card__title">Hydrogen VS Electric Cars</h3>
+              <p class="news__card__description">
                 Will hydrogen-fueled cars ever catch up to EVs?
               </p>
             </a>
-            <a href="" class="new-card">
-              <h3 class="new-card-title">The Downsides of AI Artistry</h3>
-              <p class="new-card-description">
+            <a href="#" class="news__card">
+              <h3 class="news__card__title">The Downsides of AI Artistry</h3>
+              <p class="news__card__description">
                 What are the possible adverse effects of on-demand AI image
                 generation?
               </p>
             </a>
-            <a href="" class="new-card">
-              <h3 class="new-card-title">Is VC Funding Drying Up?</h3>
-              <p class="new-card-description">
+            <a href="#" class="news__card">
+              <h3 class="news__card__title">Is VC Funding Drying Up?</h3>
+              <p class="news__card__description">
                 Private funding by VC firms is down 50% YOY. We take a look at
                 what that means.
               </p>
@@ -99,50 +99,50 @@
         </section>
       </div>
 
-      <section class="trendings-section">
+      <section class="trendings">
         <article>
-          <a href="" class="trending-card">
+          <a href="#" class="trending__card">
             <img
-              class="trending-image"
+              class="trending__image"
               src="./assets/images/image-retro-pcs.jpg"
               alt="Reviving Retro PCs"
             />
-            <div class="trending-content">
-              <h2 class="trending-rank">01</h2>
-              <h3 class="trending-stories-title">Reviving Retro PCs</h3>
-              <p class="trending-stories-description">
+            <div class="trending__content">
+              <h2 class="trending__rank">01</h2>
+              <h3 class="trending__title">Reviving Retro PCs</h3>
+              <p class="trending__description">
                 What happens when old PCs are given modern upgrades?
               </p>
             </div>
           </a>
         </article>
         <article>
-          <a href="" class="trending-card">
+          <a href="#" class="trending__card">
             <img
-              class="trending-image"
+              class="trending__image"
               src="./assets/images/image-top-laptops.jpg"
               alt="Image of a keyboard"
             />
-            <div class="trending-content">
-              <h2 class="trending-rank">02</h2>
-              <h3 class="trending-stories-title">Top 10 Laptops of 2022</h3>
-              <p class="trending-stories-description">
+            <div class="trending__content">
+              <h2 class="trending__rank">02</h2>
+              <h3 class="trending__title">Top 10 Laptops of 2022</h3>
+              <p class="trending__description">
                 Our best picks for various needs and budgets.
               </p>
             </div>
           </a>
         </article>
         <article>
-          <a href="" class="trending-card">
+          <a href="" class="trending__card">
             <img
-              class="trending-image"
+              class="trending__image"
               src="./assets/images/image-gaming-growth.jpg"
               alt="Image of a gaming console overfloating a hand"
             />
-            <div class="trending-content">
-              <h2 class="trending-rank">03</h2>
-              <h3 class="trending-stories-title">The Growth of Gaming</h3>
-              <p class="trending-stories-description">
+            <div class="trending__content">
+              <h2 class="trending__rank">03</h2>
+              <h3 class="trending__title">The Growth of Gaming</h3>
+              <p class="trending__description">
                 How the pandemic has sparked fresh opportunities.
               </p>
             </div>
