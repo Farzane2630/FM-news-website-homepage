@@ -21,23 +21,23 @@
     <title>News | Homepage</title>
   </head>
   <body>
-    <header>
-      <img class="logo" src="./assets/images/logo.svg" alt="Logo" />
+    <header class="header">
+      <img class="header__logo" src="./assets/images/logo.svg" alt="Logo" />
 
-      <nav class="navbar" aria-label="Primary" aria-live="polite">
-        <button type="button" class="menu-icon-close-btn">
-          <img src="./assets/images/icon-menu-close.svg" alt="Menu icon" />
+      <nav class="nav" aria-label="Primary" aria-live="polite">
+        <button type="button" class="nav__button nav_button--close">
+          <img src="./assets/images/icon-menu-close.svg" class="nav__icon--close" alt="Menu icon" />
         </button>
-        <ul>
-          <li><a href="#" aria-current="page">Home</a></li>
-          <li><a href="#">News</a></li>
-          <li><a href="#">Popular</a></li>
-          <li><a href="#">Trending</a></li>
-          <li><a href="#">Categories</a></li>
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#" class="nav__link" aria-current="page">Home</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">News</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Popular</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Trending</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Categories</a></li>
         </ul>
       </nav>
-      <button type="button" class="menu-icon-open-btn" aria-expanded="false">
-        <img src="./assets/images/icon-menu.svg"  alt="Menu icon" />
+      <button type="button" class="nav__button nav__button--open" aria-expanded="false">
+        <img src="./assets/images/icon-menu.svg" class="nav__icon nav__icon--open"  alt="Menu icon" />
       </button>
     </header>
 

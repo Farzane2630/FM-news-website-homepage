@@ -1,17 +1,16 @@
-const menuIconOpenBtn = document.querySelector(".menu-icon-open-btn");
-const menuIconCloseBtn = document.querySelector(".menu-icon-close-btn");
-const mobileMenu = document.querySelector(".navbar");
+const menuIconOpenBtn = document.querySelector(".nav__button--open");
+const menuIconCloseBtn = document.querySelector(".nav_button--close");
+const mobileMenu = document.querySelector(".nav");
 
 menuIconOpenBtn.addEventListener("click", () => {
-  const state = menuIconOpenBtn.getAttribute("aria-expanded") === "false";
+const state = menuIconOpenBtn.getAttribute("aria-expanded") === "false";
 
   menuIconOpenBtn.setAttribute("aria-expanded", state);
-  mobileMenu.classList.add("expanded");
+  mobileMenu.classList.add("nav--expanded");
   menuIconOpenBtn.style.display="none"
 });
 
 menuIconCloseBtn.addEventListener("click", () => {
-  mobileMenu.classList.remove("expanded");
+  mobileMenu.classList.remove("nav--expanded");
   menuIconOpenBtn.style.display="flex"
-
 });
