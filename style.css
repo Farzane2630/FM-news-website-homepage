@@ -204,7 +204,7 @@ body {
 }
 
 /* New Section */
-.new-section {
+.news {
   min-width: 15em;
   display: grid;
   background-color: var(--Very-Dark-Blue);
@@ -213,24 +213,24 @@ body {
   gap: 1em;
 }
 
-#new-title {
+.news__title {
   color: var(--Primary-Orange);
   font-size: xx-large;
 }
 
-.new-cards-wrapper {
+.news__cards {
   display: grid;
   gap: 1.5em;
 }
 
-.new-card-title:hover {
+.news__card__title:hover {
   color: var(--Primary-Orange);
 }
 
-.new-card-description {
+.news__card__description {
   font-size: smaller;
 }
-.new-card:not(:last-child) {
+.news__card:not(:last-child) {
   border-bottom: 1px solid var(--Off-White);
   padding-block-end: 1.5em;
 }
